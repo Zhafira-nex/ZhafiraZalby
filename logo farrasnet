@@ -1,0 +1,12 @@
+.logo-farras {
+    width: 60px;
+    height: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.logo-farras:hover {
+    transform: scale(1.1) rotate(-3deg);
+}
